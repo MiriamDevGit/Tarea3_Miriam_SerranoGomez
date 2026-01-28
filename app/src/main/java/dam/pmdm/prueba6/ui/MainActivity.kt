@@ -18,6 +18,7 @@ import androidx.drawerlayout.widget.DrawerLayout
 import androidx.appcompat.app.ActionBarDrawerToggle
 import androidx.appcompat.widget.Toolbar
 import androidx.appcompat.app.AlertDialog
+import androidx.core.view.GravityCompat
 
 class MainActivity : AppCompatActivity() {
 
@@ -43,11 +44,6 @@ class MainActivity : AppCompatActivity() {
             showMain()
         else
             showLogin()
-
-        episodeViewModel.episodes.observe(this) { list ->
-            adapter.updateData(list)
-        }
-        episodeViewModel.loadEpisodes()
 
     }
 
@@ -109,6 +105,7 @@ class MainActivity : AppCompatActivity() {
             when (item.itemId) {
                 R.id.menu_episodios -> {
                     recargarEpisodios()
+                    binding.drawerLayout.closeDrawer(GravityCompat.START)
                     true
                 }
                 R.id.menu_estadistica -> {
@@ -129,6 +126,11 @@ class MainActivity : AppCompatActivity() {
                 else -> false
             }
         }
+
+        episodeViewModel.episodes.observe(this) { list ->
+            adapter.updateData(list)
+        }
+        episodeViewModel.loadEpisodes()
     }
     private fun recargarEpisodios() {
         // Vaciar lista
