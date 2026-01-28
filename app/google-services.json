@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "901262927976",
+    "project_id": "prueba6-10480",
+    "storage_bucket": "prueba6-10480.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:901262927976:android:899d784337594359f3b3dd",
+        "android_client_info": {
+          "package_name": "dam.pmdm.prueba6"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCCEgnGgqgvJV646cq4VxYaPBd7WD3q89E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

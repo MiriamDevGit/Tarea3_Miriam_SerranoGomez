@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Prueba6</string>
+    <string name="cerrar_sesi_n">Cerrar sesión</string>
+    <string name="img">imagen</string>
+    <string name="nombre">nombre</string>
+    <string name="fecha">fecha</string>
+    <string name="visto">Visto</string>
+</resources>
